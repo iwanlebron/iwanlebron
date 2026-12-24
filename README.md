@@ -4,8 +4,10 @@ Welcome to my GitHub profile! I'm passionate about software development and alwa
 
 ## 🚀 About Me
 
-- 🔭 I’m currently working on several open-source projects
-- 📫 How to reach me: [Email](mailto:iwanlebron@foxmail.com)
+- 🔭 I’m currently working on several open-source projects, including [MyMacPulse](https://iwanlebron.github.io/mymacpulse/)
+- 🌐 Homepage: [iwanlebron.github.io](https://iwanlebron.github.io/)
+- 𝕏 Follow me on X: [@iwanlebron](https://x.com/iwanlebron)
+- 📫 How to reach me: [Email](mailto:iwanlebron@gmail.com)
 
 ## 🛠️ Languages and Tools
 
